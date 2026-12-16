@@ -1,0 +1,27 @@
+5
+.\mysql-relay-bin-2026@002d04@002d08@0020@00208@003a44@003a36@00200@0020@005bnote@005d@0020added@0020new@0020master_info@0020@0027@0027@0020to@0020hash@0020table@000d.000001
+4
+
+0
+0
+2026-11-30  8:22:15 7 [ERROR] Master '2026-04-08  8:44:36 0 [Note] Added new Master_info '' to hash table': Error in Log_event::read_log_event(): 'Event truncated', data_len: 808591417, event_type: 45
+2026-11-30  8:22:15 11 [ERROR] Master 'Version: '10.4.32-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution': Error in Log_event::read_log_event(): 'Event truncated', data_len: 908075065, event_type: 45
+2026-11-30  8:22:15 7 [ERROR] Master '2026-04-08  8:44:36 0 [Note] Added new Master_info '' to hash table': Error reading relay log event: slave SQL thread aborted because of I/O error
+2026-11-30  8:22:15 7 [ERROR] Master '2026-04-08  8:44:36 0 [Note] Added new Master_info '' to hash table': Slave SQL: Relay log read failure: Could not parse relay log event entry. The possible reasons are: the master's binary log is corrupted (you can check this by running 'mysqlbinlog' on the binary log), the slave's relay log is corrupted (you can check this by running 'mysqlbinlog' on the relay log), a network problem, or a bug in the master's or slave's MySQL code. If you want to check the master's binary log or slave's relay log, you will be able to know their names by issuing 'SHOW SLAVE STATUS' on this slave. Internal MariaDB error code: 1594
+2026-11-30  8:22:15 11 [ERROR] Master 'Version: '10.4.32-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution': Error reading relay log event: slave SQL thread aborted because of I/O error
+2026-11-30  8:22:15 7 [ERROR] Master '2026-04-08  8:44:36 0 [Note] Added new Master_info '' to hash table': Slave (additional info): Table 'mysql.gtid_slave_pos' doesn't exist in engine Error_code: 1932
+2026-11-30  8:22:15 11 [ERROR] Master 'Version: '10.4.32-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution': Slave SQL: Relay log read failure: Could not parse relay log event entry. The possible reasons are: the master's binary log is corrupted (you can check this by running 'mysqlbinlog' on the binary log), the slave's relay log is corrupted (you can check this by running 'mysqlbinlog' on the relay log), a network problem, or a bug in the master's or slave's MySQL code. If you want to check the master's binary log or slave's relay log, you will be able to know their names by issuing 'SHOW SLAVE STATUS' on this slave. Internal MariaDB error code: 1594
+2026-11-30  8:22:15 7 [Warning] Master '2026-04-08  8:44:36 0 [Note] Added new Master_info '' to hash table': Slave: Table 'mysql.gtid_slave_pos' doesn't exist in engine Error_code: 1932
+2026-11-30  8:22:15 11 [ERROR] Master 'Version: '10.4.32-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution': Slave (additional info): Table 'mysql.gtid_slave_pos' doesn't exist in engine Error_code: 1932
+2026-11-30  8:22:15 7 [ERROR] Master '2026-04-08  8:44:36 0 [Note] Added new Master_info '' to hash table': Error running query, slave SQL thread aborted. Fix the problem, and restart the slave SQL thread with "SLAVE START". We stopped at log 'FIRST' position 0
+2026-11-30  8:22:15 11 [Warning] Master 'Version: '10.4.32-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution': Slave: Table 'mysql.gtid_slave_pos' doesn't exist in engine Error_code: 1932
+2026-11-30  8:22:15 7 [Note] Master '2026-04-08  8:44:36 0 [Note] Added new Master_info '' to hash table': Slave SQL thread exiting, replication stopped in log 'FIRST' at position 0
+2026-11-30  8:22:15 11 [ERROR] Master 'Version: '10.4.32-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution': Error running query, slave SQL thread aborted. Fix the problem, and restart the slave SQL thread with "SLAVE START". We stopped at log 'FIRST' position 0
+2026-11-30  8:22:15 7 [Note] Master '2026-04-08  8:44:36 0 [Note] Added new Master_info '' to hash table': master was :3306
+2026-11-30  8:22:15 11 [Note] Master 'Version: '10.4.32-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution': Slave SQL thread exiting, replication stopped in log 'FIRST' at position 0
+2026-11-30  8:22:15 11 [Note] Master 'Version: '10.4.32-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution': master was :3306
+2026-11-30  8:22:45 12 [Warning] InnoDB: Allocated tablespace ID 85 for toko_2/cache, old maximum was 0
+2026-11-30  8:22:45 12 [Note] InnoDB: A bad Space ID was found in datafile: .\toko_2\customers.ibd, Space ID:4294967294, Flags: 21
+2026-11-30  8:22:45 12 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-30  8:22:45 12 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-30  8:22:45 12 [ERROR] InnoDB: Could not find a valid tablespace file for ``toko_2`.`customers``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
