@@ -20,10 +20,10 @@ class TrackVisit
                 $request->session()->put('vid', $key);
             }
 
-            Visit::firstOrCreate(
-                ['visitor_key' => $key, 'visited_on' => today()->toDateString()],
-                ['user_id' => $request->user()?->id, 'path' => Str::limit($request->path(), 250, '')]
-            );
+           Visit::firstOrCreate(
+    ['visitor_key' => $visitorKey, 'visited_on' => today()],
+    ['user_id' => auth()->id(), 'path' => $request->path()]
+);
         }
 
         return $next($request);
