@@ -21,7 +21,7 @@ class TrackVisit
             }
 
            Visit::firstOrCreate(
-    ['visitor_key' => $visitorKey, 'visited_on' => today()],
+    ['visitor_key' => $key, 'visited_on' => today()],
     ['user_id' => auth()->id(), 'path' => $request->path()]
 );
         }
